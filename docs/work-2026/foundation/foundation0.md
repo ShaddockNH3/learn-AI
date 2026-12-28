@@ -217,7 +217,16 @@ VS Code 推荐使用 Black Formatter <https://marketplace.visualstudio.com/items
 
 PyCharm 建议直接使用内置的代码格式化功能，其他编辑器可使用上面推荐的 ruff 进行代码格式化。
 
-默认快捷键 `Alt+Shift+F` 进行代码格式化，推荐打开 `保存时自动格式化`
+一般代码格式化快捷键如下：
+
+- VS Code
+  - Windows 为 Shift + Alt + F
+  - macOS 为 Shift + Option + F
+- PyCharm
+  - Windows 为 Ctrl + Alt + L
+  - macOS 为 Option + Command + L
+
+推荐打开 `保存时自动格式化`。
 
 ## 作业
 
